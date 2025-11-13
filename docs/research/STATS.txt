@@ -1,0 +1,40 @@
+--- stats for https___drone.rakuten.co.jp_lp_wall-inspection__utm_source_chatgpt.com.html ---
+https://drone.rakuten.co.jp/lp/wall-inspection/?utm_source=chatgpt.com
+title: ドローンによる外壁調査 | 楽天ドローン株式会社（旧：SKY ESTATE株式会社）
+forms: 0
+tel links: 10
+cta buttons: 13
+
+
+-----
+
+--- stats for https___www.techbuilcare.com_lp-wallinvest__utm_source_chatgpt.com.html ---
+https://www.techbuilcare.com/lp-wallinvest/?utm_source=chatgpt.com
+title: 【全国対応】外壁の点検・調査を高精度赤外線カメラやドローンで実施します｜株式会社テックビルケア
+forms: 0
+tel links: 4
+cta buttons: 33
+
+
+-----
+
+--- stats for https___www.drone-frontier.co.jp_gaiheki.html ---
+https://www.drone-frontier.co.jp/gaiheki
+title: ドローンによる外壁調査導入｜ドローン・フロンティア
+forms: 0
+tel links: 2
+cta buttons: 23
+
+
+-----
+
+--- stats for https___dronemate.co.jp__utm_source_chatgpt.com.html ---
+https://dronemate.co.jp/?utm_source=chatgpt.com
+title: ドローン赤外線外壁調査の専門｜株式会社ドローンメイト
+forms: 2
+tel links: 2
+cta buttons: 63
+
+
+-----
+
