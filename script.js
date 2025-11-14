@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', toggleFloatingCta);
   window.addEventListener('resize', toggleFloatingCta);
 
-  const revealTargets = document.querySelectorAll('.card, .metric-card, .hero-panel, .step, .faq-item, .image-slot, .merit');
+  const revealTargets = document.querySelectorAll('.card, .metric-card, .hero-panel, .step, .faq-item, .image-slot, .merit, .stat-card');
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {

@@ -23,3 +23,15 @@ yarn-debug.log*
 yarn-error.log*
 .kamui/
 .worktrees/
+
+# static site builds
+/.cache/
+/.parcel-cache/
+/dist/
+/out/
+
+# editors & misc
+.vscode/
+.idea/
+*.local
+*.tmp

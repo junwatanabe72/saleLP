@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>ドローン外壁点検 | 豊中マンション管理士合同事務所</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="豊中マンション管理士合同事務所のドローン外壁点検サービス。マンション管理組合の法定点検を、省力化しながら確実に実施します。" />
+  <style>
+    :root {
+      --primary: #004b8d;
+      --primary-dark: #003869;
+      --accent: #00b6c4;
+      --accent-light: #c2f2f6;
+      --bg-light: #f4f7fb;
+      --bg-muted: #e9eff8;
+      --text-main: #132036;
+      --text-muted: #596782;
+      --border: #d7deea;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 12px 30px rgba(5, 25, 55, 0.12);
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fff;
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      border-radius: var(--radius-md);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      padding: 0 20px;
+      margin: 0 auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+      backdrop-filter: blur(10px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      gap: 18px;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .tel-box {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .tel-label {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    .tel-number {
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 10px 25px rgba(0, 75, 141, 0.2);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 75, 141, 0.28);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+      box-shadow: none;
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    section {
+      padding: 60px 0;
+    }
+
+    .section-kicker {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin: 8px 0 18px;
+      line-height: 1.3;
+    }
+
+    .section-lead {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #f8fbff 0%, #dff5ff 45%, #f8fbff 100%);
+      padding: 80px 0 60px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(0, 182, 196, 0.15);
+      font-size: 13px;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-size: 40px;
+      line-height: 1.25;
+      margin: 16px 0;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 16px;
+      margin: 24px 0 32px;
+    }
+
+    .metric-card {
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: #fff;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .metric-value {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .hero-media {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-media::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(0, 182, 196, 0.18), transparent 50%);
+      pointer-events: none;
+    }
+
+    .media-stack {
+      position: relative;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 14px;
+      align-items: stretch;
+      z-index: 1;
+    }
+
+    .media-stack img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+    }
+
+    .media-stack .media-main {
+      min-height: 320px;
+    }
+
+    .media-stack .media-column {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .media-stack .mini-shot {
+      flex: 1;
+      min-height: 140px;
+    }
+
+    .media-caption {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      margin-top: 32px;
+    }
+
+    .card {
+      padding: 24px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: #fff;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card small {
+      display: block;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .card h3 {
+      margin: 6px 0 12px;
+      font-size: 20px;
+    }
+
+    .card ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--text-muted);
+    }
+
+    .highlight {
+      background: var(--bg-light);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      border: 1px solid var(--border);
+    }
+
+    .list-check {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .list-check li {
+      position: relative;
+      padding-left: 26px;
+    }
+
+    .list-check li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .process-step {
+      padding: 20px;
+      background: #fff;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+    }
+
+    .process-step span {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-light);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .deliverables {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .deliverable {
+      padding: 18px;
+      border-radius: var(--radius-lg);
+      background: #fff;
+      border: 1px dashed var(--border);
+    }
+
+    .cases-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 32px;
+    }
+
+    .case-card {
+      padding: 22px;
+      border-radius: var(--radius-lg);
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+    }
+
+    .case-thumb {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+    }
+
+    .case-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 32px;
+    }
+
+    .team-card {
+      padding: 22px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .gallery-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-card figcaption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 14px;
+      background: linear-gradient(0deg, rgba(11, 20, 36, 0.85), rgba(11, 20, 36, 0));
+      color: #fff;
+      font-size: 13px;
+    }
+
+    .faq-list {
+      margin-top: 32px;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-question {
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .faq-toggle {
+      font-size: 24px;
+      color: var(--accent);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.25s ease;
+      padding: 0 22px;
+      color: var(--text-muted);
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+      padding: 0 22px 18px;
+    }
+
+    .faq-item.open .faq-toggle {
+      transform: rotate(45deg);
+    }
+
+    .contact-section {
+      text-align: center;
+      background: var(--bg-light);
+      border-radius: var(--radius-lg);
+      padding: 40px;
+      border: 1px solid var(--border);
+    }
+
+    .contact-actions {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    footer {
+      background: #0b1424;
+      color: #d8e2ff;
+      padding: 50px 20px 80px;
+      margin-top: 40px;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px;
+    }
+
+    .footer-company {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .footer-table {
+      width: 100%;
+      font-size: 13px;
+      border-collapse: collapse;
+    }
+
+    .footer-table th,
+    .footer-table td {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-bottom {
+      grid-column: 1/-1;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 12px;
+    }
+
+    .floating-cta {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .floating-cta .btn {
+      padding: 10px 16px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 960px) {
+      nav ul {
+        display: none;
+      }
+      header {
+        position: static;
+      }
+      .hero-title {
+        font-size: 32px;
+      }
+      .contact-section {
+        padding: 30px 20px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      section {
+        padding: 44px 0;
+      }
+      .hero {
+        padding: 60px 0 40px;
+      }
+      .floating-cta {
+        left: 16px;
+        right: 16px;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-mark">TM</div>
+        <div>
+          <div>豊中マンション管理士合同事務所</div>
+          <small style="color:var(--text-muted);">Mankan Drone Inspection Lab</small>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#service">サービス</a></li>
+          <li><a href="#reason">選ばれる理由</a></li>
+          <li><a href="#flow">実施フロー</a></li>
+          <li><a href="#cases">導入事例</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <div class="tel-box">
+          <div class="tel-label">平日 10:00〜19:00</div>
+          <div class="tel-number">06-7492-3253</div>
+        </div>
+        <a class="btn" href="tel:0674923253">電話する</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="service">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">マンション管理士による法定点検支援</div>
+          <h1 class="hero-title">赤外線×ドローンで<br />外壁の「今」と「次」を見える化</h1>
+          <p>
+            豊中マンション管理士合同事務所が、管理組合の視点で設計・運用するドローン外壁点検サービスです。
+            建築基準法第12条の定期調査報告に必要な仕様を押さえつつ、住民説明にも使えるレポートを最短5営業日で納品します。
+          </p>
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-value">5営業日〜</div>
+              <div class="metric-label">レポート納品リードタイム</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">85%削減</div>
+              <div class="metric-label">仮設足場コスト（平均比）</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value">関西一円</div>
+              <div class="metric-label">対応エリア（大阪/兵庫/京都/奈良）</div>
+            </div>
+          </div>
+          <div>
+            <a class="btn" href="#contact">無料相談を予約</a>
+            <a class="btn btn-outline" href="tel:0674923253" style="margin-left:12px;">電話で相談</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="media-stack">
+            <img class="media-main" src="https://images.pexels.com/photos/9501152/pexels-photo-9501152.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="高層ビルの屋上を俯瞰するドローン" loading="lazy" />
+            <div class="media-column">
+              <img class="mini-shot" src="https://images.pexels.com/photos/8242177/pexels-photo-8242177.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="外壁のコンクリート面を近接撮影するドローン" loading="lazy" />
+              <img class="mini-shot" src="https://images.pexels.com/photos/22430896/pexels-photo-22430896.jpeg?auto=compress&cs=tinysrgb&w=800&h=500&fit=crop" alt="屋上プール付きタワーの側面を確認するドローン" loading="lazy" />
+            </div>
+          </div>
+          <div class="media-caption">※撮影イメージ。実査では国交省航空局への飛行許可・承認を取得の上で実施します。</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reason">
+      <div class="container">
+        <div class="section-kicker">Why Us</div>
+        <h2 class="section-title">豊中マンション管理士が選ばれる理由</h2>
+        <p class="section-lead">管理コストを抑えつつ、理事会・総会で説明しやすい証跡づくりをサポートします。</p>
+        <div class="cards-grid">
+          <div class="card">
+            <small>Reason 01</small>
+            <h3>管理士チームが調査計画を監修</h3>
+            <p>管理規約、長期修繕計画、前回調査報告を読み込んだ上で飛行ルートと撮影要件を整理。行政協議や管理組合への説明資料もセットで準備します。</p>
+          </div>
+          <div class="card">
+            <small>Reason 02</small>
+            <h3>赤外線＆4K可視光で劣化を二重チェック</h3>
+            <p>国産センサー搭載ドローンと地上撮影を組み合わせ、浮き・剥離・漏水兆候を高精度に抽出。解析結果はクラウドで共有できます。</p>
+          </div>
+          <div class="card">
+            <small>Reason 03</small>
+            <h3>法定報告フォーマットを標準付帯</h3>
+            <p>建築基準法第12条に沿った報告書テンプレートおよび写真台帳を納品。理事会・管理会社との調整議事録案までワンストップで提供します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container highlight">
+        <div class="section-kicker">Use Cases</div>
+        <h2 class="section-title">こんな課題を抱える管理組合に</h2>
+        <ul class="list-check">
+          <li>足場費用を抑えながら、外壁調査を毎回確実に実施したい</li>
+          <li>総会で住民へ説明する際に、劣化状況を可視化したい</li>
+          <li>赤外線点検の最新動向を理解したうえで行政と協議したい</li>
+          <li>大規模修繕の優先順位をエビデンス付きで整理したい</li>
+          <li>管理会社任せではなく、自主管理の視点で判断材料を得たい</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <div class="section-kicker">Visuals</div>
+        <h2 class="section-title">ドローンが捉えた現場スナップ</h2>
+        <p class="section-lead">関西圏のマンションで撮影したイメージ。高層部や細かなクラックまで色彩差で把握できます。</p>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="https://images.pexels.com/photos/22430896/pexels-photo-22430896.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop" alt="高層タワーを周回しながら撮影するドローン" loading="lazy" />
+            <figcaption>タワーマンションのファサードを一度で把握</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.pexels.com/photos/8242177/pexels-photo-8242177.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop" alt="コンクリート外壁を俯瞰する産業用ドローン" loading="lazy" />
+            <figcaption>クラックやエフロを赤外線でピンポイント抽出</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.pexels.com/photos/12476618/pexels-photo-12476618.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop" alt="摩天楼の谷間を飛行するドローン" loading="lazy" />
+            <figcaption>高層ビル群でも目視外飛行で安全に撮影</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.pexels.com/photos/4331280/pexels-photo-4331280.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop" alt="フラットアイアンビルを真上から撮るドローン" loading="lazy" />
+            <figcaption>特徴的な外形も上空オルソで確認</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.pexels.com/photos/5404299/pexels-photo-5404299.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop" alt="ハイライズ群の屋上設備を点検" loading="lazy" />
+            <figcaption>屋上設備や配管の熱異常も同時にチェック</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.pexels.com/photos/6389532/pexels-photo-6389532.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop" alt="白とブルーの外壁を沿うドローン" loading="lazy" />
+            <figcaption>住戸面の細部まで安定した距離で撮影</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="flow">
+      <div class="container">
+        <div class="section-kicker">Process</div>
+        <h2 class="section-title">ドローン点検の進め方</h2>
+        <p class="section-lead">初回ヒアリングから報告会まで、管理士が同席してスムーズに伴走します。</p>
+        <div class="process-grid">
+          <div class="process-step">
+            <span>Step 1</span>
+            <h4>現況整理・協議</h4>
+            <p>図面、前回調査、修繕履歴を整理し、飛行禁止空域や住民アナウンス計画を立案。必要に応じて行政・管理会社との調整を代行します。</p>
+          </div>
+          <div class="process-step">
+            <span>Step 2</span>
+            <h4>飛行計画 & 申請</h4>
+            <p>航空法に基づく包括/個別申請、道路占用、管理規約上の手続きをセットで支援。夜間・補助者配置などのリスクアセスメントも明文化します。</p>
+          </div>
+          <div class="process-step">
+            <span>Step 3</span>
+            <h4>ドローン撮影</h4>
+            <p>赤外線＋4K撮影を同日に実施。必要に応じてバルコニー側の地上赤外線撮影も組み合わせ、点検時間は平均5〜6時間です。</p>
+          </div>
+          <div class="process-step">
+            <span>Step 4</span>
+            <h4>解析・レポート</h4>
+            <p>AI解析と管理士の目視チェックで優先整備箇所を抽出。住民向けサマリー、理事会用詳細、行政提出用の3種レポートを提供します。</p>
+          </div>
+          <div class="process-step">
+            <span>Step 5</span>
+            <h4>報告会・修繕提案</h4>
+            <p>理事会・総会・住民説明会での登壇が可能。修繕優先度マップや概算費用表を提示し、長期修繕計画のアップデートまでサポートします。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-kicker">Menu</div>
+        <h2 class="section-title">提供メニューと成果物</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <small>Plan A</small>
+            <h3>赤外線×可視光スタンダード</h3>
+            <ul>
+              <li>赤外線オルソモザイク作成</li>
+              <li>欠陥位置図（立面図連動）</li>
+              <li>法定報告書ドラフト</li>
+            </ul>
+          </div>
+          <div class="card">
+            <small>Plan B</small>
+            <h3>詳細診断＋修繕コンサル</h3>
+            <ul>
+              <li>UAV＋地上赤外線の二重診断</li>
+              <li>修繕優先度マトリクス</li>
+              <li>長期修繕計画の改訂支援</li>
+            </ul>
+          </div>
+          <div class="card">
+            <small>Option</small>
+            <h3>追加オプション</h3>
+            <ul>
+              <li>漏水シミュレーション</li>
+              <li>バルコニー側局所足場</li>
+              <li>クラウド共有・住民ポータル</li>
+            </ul>
+          </div>
+        </div>
+        <div class="deliverables">
+          <div class="deliverable">
+            <strong>01. 写真台帳（4K/IR）</strong>
+            <p>部位別にコメントを付けた高解像度写真を200〜400枚納品。</p>
+          </div>
+          <div class="deliverable">
+            <strong>02. 劣化ヒートマップ</strong>
+            <p>赤外線解析を可視化し、危険度レベルを色分け表示。</p>
+          </div>
+          <div class="deliverable">
+            <strong>03. 行政提出書式</strong>
+            <p>建築基準法12条報告書のドラフト＆添付図面をセット化。</p>
+          </div>
+          <div class="deliverable">
+            <strong>04. 住民説明用スライド</strong>
+            <p>理事会・総会でそのまま使える10枚構成の資料。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cases">
+      <div class="container">
+        <div class="section-kicker">Case Study</div>
+        <h2 class="section-title">導入事例</h2>
+        <div class="cases-grid">
+          <div class="case-card">
+            <img class="case-thumb" src="https://images.pexels.com/photos/4817886/pexels-photo-4817886.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="大阪郊外の中層マンションを俯瞰したドローンショット" loading="lazy" />
+            <div class="case-meta">築38年 / 72戸 / 大阪府豊中市</div>
+            <h3>自主管理組合の初めてのドローン点検</h3>
+            <p>足場をかけずに1日で全周撮影を完了。これまで曖昧だった伸縮目地の劣化を赤外線で特定し、計画修繕の優先度を整理できました。</p>
+          </div>
+          <div class="case-card">
+            <img class="case-thumb" src="https://images.pexels.com/photos/12406104/pexels-photo-12406104.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="都市部の角地マンションを旋回するドローン" loading="lazy" />
+            <div class="case-meta">築27年 / 96戸 / 兵庫県西宮市</div>
+            <h3>修繕積立金の最適配分を実現</h3>
+            <p>ドローン点検結果を基に、消防設備やEV更新とのバランスを見直し、約18%のコストダウンを実現。住民説明会も当事務所が代行しました。</p>
+          </div>
+          <div class="case-card">
+            <img class="case-thumb" src="https://images.pexels.com/photos/10507792/pexels-photo-10507792.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="長岡京市の低層住宅街を点検するドローン" loading="lazy" />
+            <div class="case-meta">築32年 / 54戸 / 京都府長岡京市</div>
+            <h3>漏水懸念の早期発見</h3>
+            <p>北面タイル下の温度差を検知し、外壁の部分補修で対応。大規模修繕を2年先送りする意思決定に貢献しました。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-kicker">Team</div>
+        <h2 class="section-title">専門チーム</h2>
+        <div class="team-grid">
+          <div class="team-card">
+            <h3>マンション管理士 / 一級建築士</h3>
+            <p>日本マンション管理士連合会および大阪府マンション管理士会に所属。建築法規と管理実務の双方から点検計画をレビューします。</p>
+          </div>
+          <div class="team-card">
+            <h3>国交省登録管理業務主任者</h3>
+            <p>管理組合の議事録、契約、保険に精通。調査後の修繕工事入札や管理会社との役割分担を助言します。</p>
+          </div>
+          <div class="team-card">
+            <h3>JUIDA認定ドローンパイロット</h3>
+            <p>夜間・目視外飛行の経験豊富なパイロットが安全管理計画を立案。飛行ログと機体メンテ記録もセットで提出します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-kicker">FAQ</div>
+        <h2 class="section-title">よくある質問</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>建築基準法12条の定期報告でも使えますか？</span>
+              <div class="faq-toggle">＋</div>
+            </div>
+            <div class="faq-answer">
+              行政庁や検査機関の運用に合わせて、赤外線ドローン調査の活用実績を提示しながら事前協議を行います。必要に応じてサンプリング打診や近接目視を組み合わせ、報告書ドラフトまで作成します。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>住民説明や掲示のサポートは？</span>
+              <div class="faq-toggle">＋</div>
+            </div>
+            <div class="faq-answer">
+              調査前の掲示文、騒音・プライバシー対策の案内、撮影NG世帯との調整をテンプレート化。調査当日も管理士が立ち会い、住民対応を実施します。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>費用はどのくらいですか？</span>
+              <div class="faq-toggle">＋</div>
+            </div>
+            <div class="faq-answer">
+              建物規模や必要な近接調査の有無により変動しますが、延床6,000㎡クラスで概算55〜80万円（税別）が目安です。足場設置に比べ平均85%のコストダウン事例があります。
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <span>マンション以外も対応可能ですか？</span>
+              <div class="faq-toggle">＋</div>
+            </div>
+            <div class="faq-answer">
+              共同住宅・複合施設を中心に、学校や倉庫などの外壁調査にも対応します。まずは物件図面と所在地を共有ください。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-section">
+          <div class="section-kicker">Contact</div>
+          <h2 class="section-title">ドローン点検の無料相談</h2>
+          <p class="section-lead">
+            「まずは概算を知りたい」「管理会社とどう連携すべきか相談したい」など、お気軽にお問い合わせください。
+          </p>
+          <div class="contact-actions">
+            <a class="btn" href="tel:0674923253">06-7492-3253 に電話</a>
+            <a class="btn btn-outline" href="https://mankan.jp/drone/" target="_blank" rel="noopener">資料ダウンロード</a>
+            <a class="btn btn-outline" href="https://mankan.jp/contact/" target="_blank" rel="noopener">オンライン相談を予約</a>
+          </div>
+          <p style="font-size:12px;color:var(--text-muted);margin-top:18px;">
+            〒560-0004 大阪府豊中市少路2-3-25 D402 / 平日 10:00〜19:00 / オンライン打合せ可
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-company">豊中マンション管理士合同事務所</div>
+        <div style="font-size:13px;margin-top:6px;">Mankan Drone Inspection Lab</div>
+        <p style="font-size:13px;color:rgba(255,255,255,0.7);margin-top:12px;">
+          日本マンション管理士連合会 / 大阪府マンション管理士会所属。マンションの自主管理を専門に、法定点検と修繕計画をトータルで支援します。
+        </p>
+      </div>
+      <div>
+        <table class="footer-table">
+          <tr><th>所在地</th><td>〒560-0004 大阪府豊中市少路2-3-25 D402</td></tr>
+          <tr><th>TEL</th><td>06-7492-3253（平日 10:00〜19:00）</td></tr>
+          <tr><th>対応エリア</th><td>大阪 / 兵庫 / 京都 / 奈良（その他地域は応相談）</td></tr>
+          <tr><th>サービス</th><td>ドローン外壁点検 / 修繕計画コンサル / 管理組合アドバイザリー</td></tr>
+        </table>
+      </div>
+      <div>
+        <table class="footer-table">
+          <tr><th>加入団体</th><td>日本マンション管理士連合会 / 大阪府マンション管理士会</td></tr>
+          <tr><th>登録</th><td>国交省登録管理業務主任者 在籍</td></tr>
+          <tr><th>保険</th><td>対人・対物1億円の賠償責任保険加入</td></tr>
+          <tr><th>許可</th><td>国交省航空局包括申請・夜間/目視外飛行</td></tr>
+        </table>
+      </div>
+      <div class="footer-bottom">
+        <div>© 豊中マンション管理士合同事務所</div>
+        <div>
+          <a href="https://mankan.jp/privacy/" style="color:rgba(255,255,255,0.7);">プライバシーポリシー</a>
+          <span style="margin:0 6px;">/</span>
+          <a href="https://mankan.jp/contact/" style="color:rgba(255,255,255,0.7);">お問い合わせ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-cta">
+    <a class="btn" href="tel:0674923253">06-7492-3253</a>
+    <a class="btn btn-outline" href="#contact">資料請求</a>
+  </div>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach(function (question) {
+      question.addEventListener('click', function () {
+        const item = question.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(function (i) {
+          i.classList.remove('open');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
